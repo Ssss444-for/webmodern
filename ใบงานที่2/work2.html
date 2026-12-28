@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ใบงานที่ 2 - HTML Basic</title>
+</head>
+<body>
+
+    <header id="top">
+        <h1>ใบงานที่ 2: HTML Basic</h1>
+        <p>เมนูนำทาง:</p>
+        <nav>
+            <a href="#heading-demo">1. หัวเรื่องและย่อหน้า</a> |
+            <a href="#text-format">2. การจัดรูปแบบข้อความ</a> |
+            <a href="#links">3. ลิงก์ภายในและภายนอก</a> |
+            <a href="#desc-list">4. รายการคำอธิบาย</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <section id="heading-demo">
+        <h2>Lab Practical 1–2: หัวเรื่องและย่อหน้า</h2>
+        <h3>ตัวอย่างระดับหัวเรื่อง</h3>
+        <h1>หัวเรื่องระดับ 1 (H1)</h1>
+        <h2>หัวเรื่องระดับ 2 (H2)</h2>
+        <h3>หัวเรื่องระดับ 3 (H3)</h3>
+        <h4>หัวเรื่องระดับ 4 (H4)</h4>
+        <h5>หัวเรื่องระดับ 5 (H5)</h5>
+        <h6>หัวเรื่องระดับ 6 (H6)</h6>
+
+        <h3>ตัวอย่างย่อหน้า</h3>
+        <p>นี่คือย่อหน้าแรกที่ใช้แท็ก <code>&lt;p&gt;</code> สำหรับแสดงข้อความทั่วไปบนหน้าเว็บไซต์ สามารถเขียนอธิบายเนื้อหาได้อย่างต่อเนื่อง</p>
+        <p>นี่คือย่อหน้าที่สอง เมื่อขึ้นแท็กใหม่ เบราว์เซอร์จะเว้นบรรทัดให้โดยอัตโนมัติ หรือหากต้องการขึ้นบรรทัดใหม่ภายในย่อหน้าเดียวกัน สามารถใช้แท็ก <code>&lt;br&gt;</code><br>เหมือนบรรทัดนี้ได้เลยครับ</p>
+    </section>
+
+    <hr>
+
+    <section id="text-format">
+        <h2>การจัดรูปแบบข้อความ</h2>
+        <p>ข้อความแบบ <b>ตัวหนา (b)</b> และข้อความที่ต้องการเน้นความสำคัญแบบ <strong>ตัวหนาสำคัญ (strong)</strong></p>
+        <p>ข้อความแบบ <i>ตัวเอียง (i)</i> และข้อความแบบ <em>ตัวเอียงเน้นเสียง (em)</em></p>
+        <p>ข้อความแบบ <u>ขีดเส้นใต้ (u)</u> และข้อความแบบ <mark>ไฮไลต์สีเหลือง (mark)</mark></p>
+        <p>ข้อความแบบ <del>ขีดฆ่า (del)</del> และข้อความขนาดเล็กแบบ <small>ตัวเล็ก (small)</small></p>
+        <p>ตัวอย่างตัวยก (sup): E = mc<sup>2</sup> และตัวอย่างตัวห้อย (sub): สูตรน้ำคือ H<sub>2</sub>O</p>
+    </section>
+
+    <hr>
+
+    <section id="links">
+        <h2>ลิงก์ภายในและภายนอก</h2>
+        <h3>ลิงก์ภายใน</h3>
+        <ul>
+            <li><a href="index.html">ไปที่หน้าแนะนำตนเอง (index.html)</a></li>
+            <li><a href="#top">กลับขึ้นด้านบนสุดของหน้านี้</a></li>
+        </ul>
+
+        <h3>ลิงก์ภายนอก</h3>
+        <ul>
+            <li><a href="https://www.google.com" target="_blank" rel="noopener noreferrer">Google (เปิดแท็บใหม่)</a></li>
+            <li><a href="https://www.w3schools.com/html/" target="_blank" rel="noopener noreferrer">เรียนรู้ HTML ที่ W3Schools</a></li>
+            <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub สำหรับส่งงาน</a></li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <section id="desc-list">
+        <h2>Lab Practical 7: รายการคำอธิบาย</h2>
+        <p>คำศัพท์พื้นฐานเกี่ยวกับการพัฒนาเว็บไซต์:</p>
+        <dl>
+            <dt><strong>HTML</strong></dt>
+            <dd>HyperText Markup Language เป็นภาษาหลักที่ใช้สร้างโครงสร้างของหน้าเว็บไซต์</dd>
+
+            <dt><strong>CSS</strong></dt>
+            <dd>Cascading Style Sheets ใช้สำหรับตกแต่งสีสัน ฟอนต์ และจัดวางเลย์เอาต์ของเว็บไซต์</dd>
+
+            <dt><strong>Git &amp; GitHub</strong></dt>
+            <dd>เครื่องมือสำหรับจัดการเวอร์ชันของโค้ดและพื้นที่เก็บโค้ดออนไลน์เพื่อส่งงาน</dd>
+        </dl>
+    </section>
+
+    <hr>
+
+</body>
+</html>
